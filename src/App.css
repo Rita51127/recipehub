@@ -1,0 +1,408 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #fffaf5;
+  color: #332b27;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Navigation */
+.MuiAppBar-root {
+  background: #ffffff !important;
+  color: #332b27 !important;
+  box-shadow: 0 2px 15px rgba(70, 45, 30, 0.06) !important;
+}
+
+.MuiToolbar-root {
+  min-height: 75px !important;
+  padding-left: 6% !important;
+  padding-right: 6% !important;
+}
+
+/* Main container */
+.MuiContainer-root {
+  padding-top: 35px !important;
+  padding-bottom: 50px !important;
+}
+
+/* Headings */
+.MuiTypography-h5 {
+  font-weight: 800 !important;
+  color: #382c26;
+  letter-spacing: -0.5px;
+}
+
+/* Search field */
+.MuiTextField-root {
+  margin-top: 10px !important;
+}
+
+.MuiOutlinedInput-root {
+  border-radius: 15px !important;
+  background: white;
+}
+
+/* Recipe grid */
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 25px;
+}
+
+/* Recipe cards */
+.recipe-grid > .MuiCard-root {
+  border-radius: 20px !important;
+  background: white;
+  border: 1px solid #f3e9e1;
+  box-shadow: 0 5px 20px rgba(70, 45, 30, 0.07) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.recipe-grid > .MuiCard-root:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(70, 45, 30, 0.13) !important;
+}
+
+/* Recipe images */
+.recipe-grid .MuiCardMedia-root {
+  height: 190px !important;
+  object-fit: cover;
+}
+
+/* Card content */
+.recipe-grid .MuiCardContent-root {
+  padding: 17px !important;
+}
+
+.recipe-grid .MuiTypography-h6 {
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  line-height: 1.4;
+  min-height: 48px;
+}
+
+.recipe-grid .MuiCardContent-root .MuiTypography-body1 {
+  color: #92847b;
+  font-size: 14px;
+}
+
+/* Buttons */
+.recipe-grid .MuiButton-root {
+  border-radius: 10px !important;
+  padding: 10px !important;
+  font-weight: 700 !important;
+  text-transform: none !important;
+  margin-bottom: 8px;
+}
+
+.MuiButton-contained {
+  background: #ff7043 !important;
+}
+
+.MuiButton-contained:hover {
+  background: #e85d32 !important;
+}
+
+/* Error message */
+.error-message {
+  color: #d32f2f;
+  background: #fff0ed;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Recipe details */
+.details-page {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px rgba(70, 45, 30, 0.07);
+}
+
+.details-page h1 {
+  color: #ff7043;
+}
+
+.details-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.details-page h2 {
+  color: #e85d32;
+  margin-top: 25px;
+}
+
+.details-page li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.instructions {
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+/* Links */
+.back-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #ff7043;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Mobile responsive design */
+@media (max-width: 700px) {
+  .recipe-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .recipe-grid .MuiCardMedia-root {
+    height: 140px !important;
+  }
+
+  .MuiToolbar-root {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+}
+
+@media (max-width: 420px) {
+  .recipe-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .recipe-grid .MuiCardMedia-root {
+    height: 210px !important;
+  }
+
+  .MuiContainer-root {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+}
+
+/* Hero section */
+.hero-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 55px 0;
+}
+
+.hero-label {
+  color: #ff7043;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero-text h1 {
+  font-size: clamp(34px, 5vw, 55px);
+  line-height: 1.15;
+  margin: 18px 0;
+  color: #382c26;
+  letter-spacing: -2px;
+}
+
+.hero-text h1 span {
+  color: #ff7043;
+}
+
+.hero-text p {
+  color: #82766e;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 430px;
+  margin-bottom: 25px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 25px;
+}
+
+/* Discover section */
+.discover-section {
+  padding: 25px 0 50px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 35px 0 20px;
+}
+
+.section-heading h2 {
+  font-size: 27px;
+  margin: 8px 0;
+  color: #382c26;
+}
+
+.section-heading span {
+  color: #92847b;
+  font-size: 13px;
+}
+
+.category-heading {
+  margin-top: 30px;
+  font-size: 18px;
+}
+
+.category-list {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 18px 0 35px;
+}
+
+.category-button {
+  border: 1px solid #f4d8c9;
+  background: white;
+  color: #70574b;
+  border-radius: 30px;
+  padding: 12px 22px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.category-button:hover {
+  background: #ff7043;
+  color: white;
+  border-color: #ff7043;
+}
+
+/* Recipe card actions */
+.card-actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Footer */
+.footer {
+  background: #382c26;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+.footer h2 {
+  color: #ffab40;
+}
+
+.footer p {
+  font-size: 13px;
+  color: #e4d5ca;
+}
+
+/* Responsive hero */
+@media (max-width: 700px) {
+  .hero-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 35px 0;
+  }
+
+  .hero-image img {
+    height: 230px;
+  }
+
+  .hero-text h1 {
+    font-size: 38px;
+  }
+
+  .section-heading h2 {
+    font-size: 22px;
+  }
+}
+
+/* Premium recipe cards */
+.premium-card {
+  position: relative;
+  border-radius: 20px !important;
+  overflow: hidden;
+  background: white;
+  border: 1px solid #f1e7df;
+  box-shadow: 0 5px 20px rgba(70, 45, 30, 0.06) !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.premium-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(70, 45, 30, 0.13) !important;
+}
+
+.recipe-image-wrapper {
+  position: relative;
+}
+
+.premium-card .MuiCardMedia-root {
+  height: 200px !important;
+  object-fit: cover;
+}
+
+.heart-button {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #ff7043;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.recipe-category {
+  display: inline-block;
+  background: #fff0e8;
+  color: #e85d32;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.recipe-description {
+  color: #92847b !important;
+  font-size: 13px !important;
+  margin-top: 8px !important;
+  line-height: 1.5 !important;
+}
+
+.premium-card .MuiCardContent-root {
+  padding: 18px !important;
+}
+
+@media (max-width: 420px) {
+  .premium-card .MuiCardMedia-root {
+    height: 210px !important;
+  }
+}
