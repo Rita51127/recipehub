@@ -1,16 +1,73 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# 🍳 RecipeHub – Recipe Finder
 
-Currently, two official plugins are available:
+RecipeHub is a colorful and user-friendly recipe finder web application built with React and Vite. It helps users discover recipes, search for meals, view ingredients and cooking instructions, and save their favourite recipes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
 
-## React Compiler
+https://recipehub-iemv-git-main-rita51127s-projects.vercel.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- Search for recipes by name.
+- Browse recipes by food category.
+- View recipe images and details.
+- Display ingredients and measurements.
+- Read step-by-step cooking instructions.
+- Watch recipe videos when available.
+- Add and remove favourite recipes.
+- View saved recipes on the Favourites page.
+- Responsive design for mobile and desktop.
+- Progressive Web App (PWA) support.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Technologies Used
+
+- React
+- JavaScript
+- Vite
+- Material UI (MUI)
+- React Router
+- CSS
+- TheMealDB API
+- Local Storage
+- Progressive Web App (PWA)
+- Git and GitHub
+- Vercel
+
+## 🍽️ API
+
+RecipeHub uses TheMealDB public API to retrieve recipe information, ingredients, images, and cooking instructions.
+
+API: https://www.themealdb.com/api.php
+
+## 🚀 Run the Project Locally
+
+1. Clone the repository:
+
+   git clone https://github.com/Rita51127/recipehub.git
+
+2. Open the project folder:
+
+   cd recipehub
+
+3. Install dependencies:
+
+   npm install
+
+4. Start the development server:
+
+   npm run dev
+
+5. Open the local URL shown in your terminal.
+
+## 📱 PWA Support
+
+RecipeHub supports Progressive Web App installation. Users can install the application on supported devices for an app-like experience.
+
+## 👩‍💻 Developer
+
+Developed as a college final project for Mobile Web Application Development.
+
+## 🤖 AI Use Declaration
+
+AI assistance was used for learning, understanding code, debugging, and improving parts of the application. The project was tested and modified during development. I am responsible for understanding and explaining the code submitted.
