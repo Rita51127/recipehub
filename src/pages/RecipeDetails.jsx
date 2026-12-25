@@ -73,6 +73,15 @@ function RecipeDetails() {
     }
   }
 
+  // Clean and organize recipe instructions.
+  const instructions = (recipe.strInstructions || '')
+    .replace(/\r\n/g, '\n')
+    .replace(/\r/g, '\n')
+    .split('\n')
+    .map((step) => step.trim())
+    .filter((step) => step.length > 0)
+    .filter((step) => !/^step\s*\d+\s*:?\s*$/i.test(step));
+
   return (
     <div className="details-page">
       <Container maxWidth="lg">
@@ -151,15 +160,12 @@ function RecipeDetails() {
             </p>
 
             <div className="instructions-text">
-              {recipe.strInstructions
-                .split(/\r\n|\n/)
-                .filter((step) => step.trim())
-                .map((step, index) => (
-                  <div className="instruction-step" key={index}>
-                    <span className="step-number">{index + 1}</span>
-                    <p>{step}</p>
-                  </div>
-                ))}
+              {instructions.map((step, index) => (
+                <div className="instruction-step" key={index}>
+                  <span className="step-number">{index + 1}</span>
+                  <p>{step}</p>
+                </div>
+              ))}
             </div>
           </div>
         </section>
